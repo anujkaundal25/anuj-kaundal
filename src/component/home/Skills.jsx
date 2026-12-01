@@ -140,9 +140,9 @@ export default function SkillsSection() {
               <div className="absolute inset-x-0 top-0 h-0.5 rounded-t-2xl bg-gradient-to-r from-transparent via-white to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
 
               {/* Card Header */}
-              <h3 className="text-xl font-bold text-white group-hover:text-[#4d8ef7] transition-colors">
+              <p className="text-xl font-bold text-white group-hover:text-[#4d8ef7] tracking-widest transition-colors">
                 {category.title}
-              </h3>
+              </p>
               <p className="mt-2 text-sm leading-relaxed text-white/55">
                 {category.subtitle}
               </p>

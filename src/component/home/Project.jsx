@@ -65,7 +65,7 @@ export default function PortfolioSection() {
                 <p className="mx-auto w-fit rounded-full bg-white px-2 py-1 text-center text-xs font-semibold uppercase tracking-[0.25em] text-black">
                   {project.category}
                 </p>
-                <h3 className="mt-2 text-center text-xl font-semibold">{project.title}</h3>
+                <p className="mt-2 tracking-widest text-center text-xl font-semibold">{project.title}</p>
               </div>
             </motion.a>
           ))}

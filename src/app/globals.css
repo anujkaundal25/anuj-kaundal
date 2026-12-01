@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "lenis/dist/lenis.css";
 
 :root {
   --background: #ffffff;
@@ -40,9 +41,6 @@ h6 {
   paint-order: stroke fill;
 }
 
-html {
-  scroll-behavior: smooth;
-}
 button,li{
   cursor:pointer
 }
