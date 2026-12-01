@@ -6,6 +6,7 @@ import Services from "@/component/home/Services";
 import PortfolioSection from "@/component/home/Project";
 import Contact from "@/component/home/Contact";
 import Footer from "@/component/ui/Footer";
+import Resume from "@/component/home/Resume";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
       <Skills/>
       {/* <Services/> */}
       <PortfolioSection/>
+      <Resume/>
       <Contact/>
       <Footer/>
     </SiteLayout>

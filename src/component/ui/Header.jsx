@@ -12,6 +12,7 @@ function Header({ isOpen, onOpenChange }) {
     // { label: "Services", id: "services" },
     { label: "Projects", id: "portfolio" },
     { label: "Contact", id: "contact" },
+    { label: "Resume", id: "resume" },
   ];
 
   useEffect(() => {
