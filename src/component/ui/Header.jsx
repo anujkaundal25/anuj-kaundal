@@ -1,5 +1,6 @@
 "use client";
 import React, { useEffect, useState } from "react";
+import SplashCursor from "./SplashCursor";
 
 function Header({ isOpen, onOpenChange }) {
   const [activeTab, setActiveTab] = useState("Home");
@@ -41,6 +42,15 @@ function Header({ isOpen, onOpenChange }) {
 
   return (
     <>
+      <SplashCursor
+        colors={["#ffffff"]}
+        rainbow={false}
+        colorSpeed={0}
+        quality="medium"
+        intro={false}
+        theme="dark"
+        zIndex={60}
+      />
       {!isOpen && (
         <button
           type="button"
@@ -87,9 +97,9 @@ function Header({ isOpen, onOpenChange }) {
 
         <img src="/profile.jpg" alt="" className="h-28 w-28 rounded-full object-cover"/>
         <div className="space-y-10">
-          <h1 className="text-2xl font-black italic">
+          <p className="text-2xl font-black italic">
             𝔸𝕟𝕦𝕛 𝕂𝕒𝕦𝕟𝕕𝕒𝕝
-          </h1>
+          </p>
 
           <ul className="space-y-5 text-xl cursor-pointer">
             {menuItems.map(({ label, id }) => {
