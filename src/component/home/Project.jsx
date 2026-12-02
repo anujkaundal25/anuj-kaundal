@@ -42,7 +42,7 @@ const projects = [
   {
     title: "Event Planner",
     category: "Event Organiser Website",
-    image: "/portfolio-img/web9.webp",
+    image: "/portfolio-img/web9.png",
     live: "https://healthexpressambulette.com/",
     vercel: "https://kyvo-holdings.vercel.app/",
   },
